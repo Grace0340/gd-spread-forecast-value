@@ -169,9 +169,10 @@ def run_portfolio(job):
                 table = u_table(e_val, lam, rng)
                 g_or = L_te * s_te + lam * L_te * np.abs(s_te)
                 bids = {m: np.interp(np.clip(t, 0, 1), TG, table) for m, t in tau.items()}
+                bids["SIGN_ORACLE"] = np.where(s_te > 0, UG[-1], UG[0])
                 bids["LOAD_ONLY"] = np.full(len(te), np.clip(1 + med, UG[0], UG[-1]))
                 with np.errstate(divide="ignore", invalid="ignore"):
-                    bids["LOAD_ORACLE"] = L_te / Lhat
+                    bids["LOAD_ORACLE"] = np.clip(L_te / Lhat, UG[0], UG[-1])
                 for m, u in bids.items():
                     exc_all = g_or - gain(u * Lhat, L_te, s_te, lam)
                     for sub, ok in (("NORMAL", ok_all & normal), ("ALLDAYS", ok_all)):

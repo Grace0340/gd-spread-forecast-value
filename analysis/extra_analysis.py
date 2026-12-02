@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""实验 7–10 的汇总与风险指标，写入 out/data/*.csv（口径同表 3：λ0 = 5%、正常日、LightGBM 负荷，除非另有说明）。
+"""实验 7–10 的汇总与风险指标，写入 out/data/*.csv（口径同表 3：λ0 = 20%、正常日、LightGBM 负荷，除非另有说明）。
 
   exp7()  ：25 个月（2024-05 ~ 2026-05）回测，EWELD 平移 208 / 200 / 216 周 → exp7_table.csv、exp7_extra.csv
   risk()  ：EWM-14d 相对只看负荷的逐日 / 逐月表现与尾部风险 → risk.csv

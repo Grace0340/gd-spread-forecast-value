@@ -234,8 +234,8 @@ def s10():
              "GD-ALL14": "GD-2024 sum", "GD-EQ14": "GD-2024 equal"}
     kinds = ("cfd", "cfd_k1.05", "cfd_k1.10", "cf")
     lines = ["\\begin{tabular}{llccccc}", "\\hline",
-             " & & & \\multicolumn{3}{c}{Hourly cap and daily cap at $\\kappa\\sum_t\\hat L_t$} & \\\\",
-             "Data & $\\lambda_0=c$ & Current rule & $\\kappa=1.00$ & $\\kappa=1.05$ & $\\kappa=1.10$ & Hourly cap only \\\\", "\\hline"]
+             " & & & \\multicolumn{3}{c}{Hourly cap and daily cap at $\\eta\\sum_t\\hat L_t$} & \\\\",
+             "Data & $\\lambda_0=c$ & Current rule & $\\eta=1.00$ & $\\eta=1.05$ & $\\eta=1.10$ & Hourly cap only \\\\", "\\hline"]
     for m, mname in (("EWM14", "EWM-14d"), ("RECENT28", "Recent-28d")):
         for panel, title in (("v", "value"), ("d", "value minus value under the current rule")):
             lines.append(f"\\multicolumn{{7}}{{@{{}}l}}{{\\textit{{{mname}: {title}}}}} \\\\")

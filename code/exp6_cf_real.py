@@ -61,6 +61,8 @@ def run(name, seed_key, df, tau_fn, s_ser, index, months):
             exc0 = -X2.gain(u0 * Lhat, L_te, s_te, lam)
             for m, t in tau.items():
                 u = np.interp(np.clip(t, 0, 1), X2.TG, tables[lam])
+                if m == "SIGN_ORACLE":
+                    u = np.where(s_te > 0, X2.UG[-1], X2.UG[0])
                 add("cur", lam, m, exc0 + X2.gain(u * Lhat, L_te, s_te, lam))
         for c in LEVELS:
             for m, t in tau.items():

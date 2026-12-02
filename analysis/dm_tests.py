@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Diebold–Mariano 检验与留一月稳健性（口径同表 3：λ0 = 5%、正常日、LightGBM 负荷）。
+"""Diebold–Mariano 检验与留一月稳健性（口径同表 3：λ0 = 20%、正常日、LightGBM 负荷）。
 
 损失差 d_t 取第 t 日两种申报的超额成本之差除以日均负荷，使 mean(d) 恰为表 3 的节省（元/MWh）。
 DM 统计量 = mean(d) / sqrt(LRV / T)，LRV 用 Newey–West（Bartlett 核，滞后 7 日），参照 t(T−1) 分布，双侧。

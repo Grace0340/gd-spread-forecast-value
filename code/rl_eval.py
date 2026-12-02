@@ -125,9 +125,10 @@ def evaluate(name, df, index, months, s_ser, tau_fn, seed_key, load_models=("LGB
                 table = X2.u_table(e_val, lam, rng)
                 g_or = L_te * s_te + lam * L_te * np.abs(s_te)
                 bids = {m: np.interp(np.clip(t, 0, 1), X2.TG, table) for m, t in tau.items()}
+                bids["SIGN_ORACLE"] = np.where(s_te > 0, X2.UG[-1], X2.UG[0])
                 bids["LOAD_ONLY"] = np.full(len(te), u0)
                 with np.errstate(divide="ignore", invalid="ignore"):
-                    bids["LOAD_ORACLE"] = L_te / Lhat
+                    bids["LOAD_ORACLE"] = np.clip(L_te / Lhat, X2.UG[0], X2.UG[-1])
                 for m, sg in sgn.items():
                     bids[m] = u0 * (1 + lam * sg)
                 exc = {m: g_or - X2.gain(u * Lhat, L_te, s_te, lam) for m, u in bids.items()}

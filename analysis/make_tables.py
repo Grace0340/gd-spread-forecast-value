@@ -21,7 +21,7 @@ ROWS = [("CLIM", "Climatology"), ("HOUR", "Hourly climatology"), ("RECENT28", "R
 
 
 def num(x):
-    s = f"{x:.2f}" if abs(x) >= 0.005 else "0.00"
+    s = f"{x:.2f}" if abs(x) >= 0.005 else ("-0.00" if x < 0 else "0.00")
     return "$-$" + s[1:] if s.startswith("-") else s
 
 

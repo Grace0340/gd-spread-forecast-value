@@ -90,6 +90,11 @@ The code (`code/`, `analysis/`, `scripts/`, `tools/`) is released under the MIT 
 
 Please cite the article and the Zenodo record of this code; see `CITATION.cff`.
 
+## Version history
+
+- 1.0.2: the known-sign oracle bids the edge of the range, u = 1 ± r, as stated in the article; earlier versions took its bid from the decision table at τ = 1 or 0, which could lie inside the range and overstated its cost. The perfect-load oracle is truncated to the range in all experiments. Feasible forecasts are not affected.
+- 1.0.0, 1.0.1: first release of the code for the submitted manuscript.
+
 ## Contact
 
 Yao Guo, School of Economics and Management, Jiangmen Polytechnic, guoyao@jmpt.edu.cn

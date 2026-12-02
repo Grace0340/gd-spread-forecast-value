@@ -102,6 +102,7 @@ def evaluate(job):
                         for tb, table in (("IND", t_ind), ("JOINT", t_j)):
                             bids = dict(base)
                             bids.update({m: np.interp(np.clip(t, 0, 1), TG, table) for m, t in tau.items()})
+                            bids["SIGN_ORACLE"] = np.where(s_te > 0, ug[-1], ug[0])
                             for m, u in bids.items():
                                 exc = (g_or - X2.gain(u * Lhat, L_te, s_te, lam))[ok]
                                 rows.append((data, pk, name, lm, tb, r, m, lam, str(mon), float(exc.sum()), float(L_te[ok].sum())))
