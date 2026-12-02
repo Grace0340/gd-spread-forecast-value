@@ -1,0 +1,13 @@
+# input data are not redistributed (see data/README.md)
+data/*
+!data/README.md
+!data/SHA256SUMS.txt
+
+# outputs of a re-run
+out/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

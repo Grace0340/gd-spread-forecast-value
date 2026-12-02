@@ -1,0 +1,49 @@
+{
+  "title": "Code for: How much is a price forecast worth to a retailer? Deviation-gain recovery rules and the decision value of spread forecasts in Guangdong's spot market",
+  "upload_type": "software",
+  "description": "<p>Code for the article <em>How much is a price forecast worth to a retailer? Deviation-gain recovery rules and the decision value of spread forecasts in Guangdong's spot market</em> (Y. Guo and P. Peng, submitted to Electric Power Systems Research).</p><p>The scripts evaluate the decision value of forecasts of the real-time minus day-ahead price spread for an electricity retailer bidding under the deviation-gain recovery rule of the Guangdong spot market. This record contains the code only. The computed outputs will be deposited when the article is published. The input data (GD-Spot v1.1, EWELD and the Guangdong Smart Grid AI dataset) are public under CC BY 4.0 and are not redistributed; data/README.md explains how to obtain them.</p>",
+  "creators": [
+    {
+      "name": "Guo, Yao",
+      "affiliation": "Jiangmen Polytechnic",
+      "orcid": "0009-0007-6700-5905"
+    },
+    {
+      "name": "Peng, Penggui",
+      "affiliation": "Jiangmen Polytechnic",
+      "orcid": "0009-0008-5682-4523"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "version": "1.0.0",
+  "language": "eng",
+  "keywords": [
+    "electricity spot market",
+    "electricity retailer",
+    "day-ahead bidding",
+    "price spread forecasting",
+    "decision value of forecasts",
+    "Guangdong"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.23856339",
+      "relation": "requires",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1038/s41597-023-02503-6",
+      "relation": "requires",
+      "resource_type": "publication-datapaper",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.21227/9avf-qp24",
+      "relation": "requires",
+      "resource_type": "dataset",
+      "scheme": "doi"
+    }
+  ]
+}

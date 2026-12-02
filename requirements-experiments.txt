@@ -1,0 +1,9 @@
+# Versions on the Linux server that ran the experiments (code/, scripts/run_experiments.sh).
+# For a CPU-only machine, install torch==2.3.0 from https://download.pytorch.org/whl/cpu instead.
+numpy==2.5.5
+pandas==3.0.6
+scipy==1.18.1
+scikit-learn==1.9.1
+lightgbm==4.7.0
+torch==2.3.0
+chinesecalendar==1.12.1
